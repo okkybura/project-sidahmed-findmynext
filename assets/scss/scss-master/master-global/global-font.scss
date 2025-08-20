@@ -1,0 +1,65 @@
+
+
+// Utitlities
+
+@import "../../Scss-Utilities/Utilities.scss";
+
+// -------------------- Global - Font -------------------- //
+
+// Font - Primary
+
+@font-face {
+  font-family       : 'Lexend';
+  font-style        : normal;
+  font-weight       : 300;
+  src               : url('/assets/fonts/Lexend/Lexend-Light.ttf');
+  font-display      : swap;
+}
+
+@font-face {
+  font-family       : 'Lexend';
+  font-style        : normal;
+  font-weight       : 400;
+  src               : url('/assets/fonts/Lexend/Lexend-Regular.ttf');
+  font-display      : swap;
+}
+
+@font-face {
+  font-family       : 'Lexend';
+  font-style        : normal;
+  font-weight       : 500;
+  src               : url('/assets/fonts/Lexend/Lexend-Medium.ttf');
+  font-display      : swap;
+}
+
+@font-face {
+  font-family       : 'Lexend';
+  font-style        : normal;
+  font-weight       : 600;
+  src               : url('/assets/fonts/Lexend/Lexend-SemiBold.ttf');
+  font-display      : swap;
+}
+
+@font-face {
+  font-family       : 'Lexend';
+  font-style        : normal;
+  font-weight       : 700;
+  src               : url('/assets/fonts/Lexend/Lexend-Bold.ttf');
+  font-display      : swap;
+}
+
+@font-face {
+  font-family       : 'Lexend';
+  font-style        : normal;
+  font-weight       : 800;
+  src               : url('/assets/fonts/Lexend/Lexend-ExtraBold.ttf');
+  font-display      : swap;
+}
+
+@font-face {
+  font-family       : 'Lexend';
+  font-style        : normal;
+  font-weight       : 900;
+  src               : url('/assets/fonts/Lexend/Lexend-Black.ttf');
+  font-display      : swap;
+}
